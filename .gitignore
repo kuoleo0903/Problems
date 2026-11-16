@@ -1,0 +1,22 @@
+/不懂
+# /.gitignore
+**/*.ini
+
+# 忽略 CPH 工具產生的資料夾與設定檔
+**/.cph/
+**/*.prob
+
+# 忽略編譯後的執行檔 (Windows & Mac/Linux)
+*.exe
+*.out
+*.app
+*.o
+*.obj
+
+# 忽略常見的偵錯與暫存檔案
+*.log
+*.tmp
+.DS_Store
+
+# 如果你有使用 VS Code，忽略其設定資料夾
+.vscode/
