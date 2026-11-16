@@ -12,6 +12,9 @@
 *.app
 *.o
 *.obj
+*.dSYM/
+application
+main
 
 # 忽略常見的偵錯與暫存檔案
 *.log
