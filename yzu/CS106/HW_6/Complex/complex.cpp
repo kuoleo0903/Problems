@@ -21,7 +21,7 @@ void Complex::subtractFrom(Complex c){
 }
 
 void Complex::multiplyBy(Complex c){
-    double nx = x * c.x + y * c.y;
+    double nx = x * c.x - y * c.y;
     double ny = x * c.y + y * c.x;
     x = nx;
     y = ny;
@@ -30,7 +30,7 @@ void Complex::multiplyBy(Complex c){
 void Complex::divideBy(Complex c){
     double demon = c.x * c.x + c.y * c.y;
     double nx = (x*c.x + y*c.y)/demon;
-    double ny = (y*c.x + x*c.y)/demon;
+    double ny = (y*c.x - x*c.y)/demon;
     x = nx;
     y = ny;
 }

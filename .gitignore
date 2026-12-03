@@ -2,6 +2,7 @@
 # /.gitignore
 **/*.ini
 
+
 # 忽略 CPH 工具產生的資料夾與設定檔
 **/.cph/
 **/*.prob
@@ -16,6 +17,7 @@
 *.bin
 application
 main
+*.zip
 
 # 忽略常見的偵錯與暫存檔案
 *.log
